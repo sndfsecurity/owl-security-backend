@@ -178,6 +178,7 @@ public class ReportServiceImpl implements ReportService {
 	    }
 
 	    report.setClientId(request.getClientId());
+	    report.setShopName(request.getShopName());
 	    report.setReportDate(request.getReportDate());
 	    report.setReportTime(request.getReportTime());
 	    report.setStatus(request.getStatus());
@@ -227,6 +228,7 @@ public class ReportServiceImpl implements ReportService {
 	    }
 
 	    report.setClientId(request.getClientId());
+	    report.setShopName(request.getShopName());
 	    report.setReportDate(request.getReportDate());
 	    report.setReportTime(request.getReportTime());
 	    report.setStatus(request.getStatus());
@@ -315,6 +317,7 @@ public class ReportServiceImpl implements ReportService {
 	    }
 
 	    report.setClientId(request.getClientId());
+	    report.setShopName(request.getShopName());
 	    report.setStatus(request.getStatus());
 	    report.setPriority(request.getPriority());
 	    report.setNotes(request.getNotes());

@@ -12,6 +12,7 @@ public class Report {
     private Long id;
 
     private Long clientId;
+    private String shopName;
 
     private String reportDate;
 
@@ -40,16 +41,14 @@ public class Report {
     @Column(name = "video_url")
     private List<String> videoUrls;
     
-   
-
 	private String videoUrl;
     
     private String videoPath; 
     
     private String pdfUrl;
     
-    private String reportLifecycle = "SUBMITTED";
-
+    private String reportLifecycle = "SUBMITTED";   
+    
     @Lob
     @Column(columnDefinition = "LONGTEXT")
     private String draftData;
@@ -201,5 +200,12 @@ public class Report {
 
 	public void setUpdatedAt(LocalDateTime updatedAt) {
 	    this.updatedAt = updatedAt;
+	}
+	public String getShopName() {
+	    return shopName;
+	}
+
+	public void setShopName(String shopName) {
+	    this.shopName = shopName;
 	}
 }

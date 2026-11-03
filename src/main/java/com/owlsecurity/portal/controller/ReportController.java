@@ -41,6 +41,7 @@ public class ReportController {
         Report report = new Report();
 
         report.setClientId(request.getClientId());
+        report.setShopName(request.getShopName());
         report.setReportDate(request.getReportDate());
         report.setReportTime(request.getReportTime());
         report.setStatus(request.getStatus());
@@ -116,6 +117,7 @@ public class ReportController {
         Report report = new Report();
 
         report.setClientId(request.getClientId());
+        report.setShopName(request.getShopName());
         report.setReportDate(request.getReportDate());
         report.setReportTime(request.getReportTime());
         report.setStatus(request.getStatus());

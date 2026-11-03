@@ -5,6 +5,7 @@ import java.util.List;
 public class ReportRequest {
 
     private Long clientId;
+    private String shopName;
     private String reportDate;
     private String reportTime;
     private String status;
@@ -117,5 +118,13 @@ public class ReportRequest {
 
     public void setDraftData(String draftData) {
         this.draftData = draftData;
+    } 
+    
+    public String getShopName() {
+        return shopName;
+    }
+
+    public void setShopName(String shopName) {
+        this.shopName = shopName;
     }
 }
